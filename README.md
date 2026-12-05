@@ -1,6 +1,7 @@
 ### this was built while me and 14 other students went to barcelona and worked on an assigned project. this is simply a tool i made to back our claims.
 # Appats Model Tracker
-live demo, something may broke, becuse im not updating it. https://domentn.github.io/appats-tracker/
+live demo, something may break, becuse im not updating it. https://domentn.github.io/appats-tracker/
+
 An interactive chart of AI models' intelligence against cost per task, filtered by Appats' requirements: Spanish and Catalan support, a GDPR Art. 28 DPA, processing in the EU/EEA, no training on Appats' data, no data kept by the host, and tool calling for escalation to a person. A Score card ranks the models that meet them by weights you set for each requirement plus intelligence, cost and environmental footprint. The page is `index.html`; its link is under **Settings → Pages**.
 
 ## How it stays current
